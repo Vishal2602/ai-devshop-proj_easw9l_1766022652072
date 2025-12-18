@@ -1,0 +1,24 @@
+PM SUMMARY: Time Zoo
+
+CONCEPT: Multi-timer app where each timer is a creature with personality. Visual, fun, low-stress productivity.
+
+TARGET USER: Busy creatives (25-40) who juggle tasks and want tools with personality.
+
+CORE FEATURES:
+1. Creature Timer Ecosystem - 6 timer types with unique behaviors
+2. Buddy System - Pair timers that auto-chain
+3. Multi-Timer Home - Stackable cards, mood ring progress
+4. Adaptive Ambient Sound - Changes with active creatures
+5. Streak & Celebrations - Micro-rewards for completion
+
+USER FLOW: Open → Add creature timer → Set duration/stages → Optional buddy → Run → Interact → Complete → Celebrate → Buddy auto-triggers
+
+EMOTIONAL GOAL: Delighted, in control, playfully accountable, accomplished, calm. Tending a zoo, not running a factory.
+
+MVP MILESTONES:
+- M1: Foundation (home screen, 2 creatures)
+- M2: All 6 creatures with behaviors
+- M3: Buddy system
+- M4: Polish (animations, sound, streaks)
+
+DESCOPED: Social features, customization, wearables
